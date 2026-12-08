@@ -28,4 +28,4 @@ This project analyzes Blinkit's delivery Service Level Agreement (SLA) performan
 - GitHub version control and project publishing.
 
 ## Author
-Capstone Project – Blinkit SLA Diagnostic Analysis
+Hemant Garg
